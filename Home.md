@@ -2,4 +2,5 @@
 
 ¡Bienvenidos a la wiki de WallaPet!
 
-Esta wiki esta preparada para que sea desarrollada a lo largo del proyecto, por los diferentes colaboradores, con el fin de dar información de uso y funcionalidades de la app.
+Hemos decidido trasladar la wiki a nuestra página web.
+La wiki oficial puede ser visitada ahora (y en adelante) en: [wiki.wallapet.com](http://wiki.wallapet.com/) .
